@@ -13,7 +13,7 @@ Eklentide iki şey var:
 ## Gerekenler
 
 - Windows
-- **Prism 2** kurulu (varsayılan yer: `C:\Program Files\Prism2`), içinde kullanıcı adın girilmiş
+- **Prism 2.1.4.3** kurulu (kurulum programının varsayılan yeri: `C:\Program Files\Prism Pipeline\v2.1.4`), içinde kullanıcı adın girilmiş
 - **Claude Code**
 
 ## Kurulum
@@ -28,7 +28,7 @@ Claude Code'u aç ve sırayla şunları yaz:
 Sonra Claude Code'u kapatıp yeniden aç. Denemek için Claude'a şunu yaz: `Prism'e bağlı mısın?`
 Claude Prism sürümünü, kullanıcı adını ve projeni söylemeli.
 
-**Prism başka bir klasöre kuruluysa** (örneğin `D:\Prism2`) kurulumdan önce bir kere PowerShell'de şunu çalıştır,
+**Prism başka bir klasöre kuruluysa** (örneğin `D:\Prism2` ya da eski `C:\Program Files\Prism2`) kurulumdan önce bir kere PowerShell'de şunu çalıştır,
 sonra bilgisayardan çıkıp tekrar gir:
 
 ```powershell

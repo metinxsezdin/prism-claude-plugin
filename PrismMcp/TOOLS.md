@@ -8,7 +8,7 @@ artists, and tidy up versions. Unity does not need to be open, and no tool ever 
 - **Server:** `PrismMcp/server.py`, run with Prism's own Python (`<PrismRoot>\Python313\python.exe`), speaking MCP over stdio.
   The MCP server name is `prism`; installed as this plugin, Claude Code shows its tools as `mcp__plugin_prism_prism__<name>`.
 - **Install:** as a Claude Code plugin (see the README).
-- **Prism:** the first call loads Prism without UI; that can take a few seconds. Team Prism version: **2.1.2.1**. `status`
+- **Prism:** the first call loads Prism without UI; that can take a few seconds. Team Prism version: **2.1.4.3**. `status`
   warns when the machine has another version.
 - **Project:** Claude starts in the user's current Prism project. `set_project` switches only Claude's session; the user's own
   Prism, Maya, Blender and Unity keep their project unless `persist: true` is confirmed.
@@ -46,7 +46,7 @@ token. Show the new preview.
 ## Session and project
 
 ### status
-Prism version, team version, Prism user and abbreviation, active project, server version; `warning` when Prism is not 2.1.2.1.
+Prism version, team version, Prism user and abbreviation, active project, server version; `warning` when Prism is not 2.1.4.3.
 `needs_input` (`missing: ["prismUser"]`) when no Prism user name is set (checked before Prism starts, so Prism never saves
 the Windows login as the name). `projectProblem` says when the user's project is set but its drive is not reachable.
 

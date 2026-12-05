@@ -1,10 +1,10 @@
 {
   "mcpServers": {
     "prism": {
-      "command": "${PRISM_ROOT:-C:/Program Files/Prism2}/Python313/python.exe",
+      "command": "${PRISM_ROOT:-C:/Program Files/Prism Pipeline/v2.1.4}/Python313/python.exe",
       "args": ["${CLAUDE_PLUGIN_ROOT}/PrismMcp/server.py"],
       "env": {
-        "PRISM_ROOT": "${PRISM_ROOT:-C:/Program Files/Prism2}"
+        "PRISM_ROOT": "${PRISM_ROOT:-C:/Program Files/Prism Pipeline/v2.1.4}"
       }
     }
   }
